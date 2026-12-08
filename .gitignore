@@ -1,0 +1,13 @@
+# Host configuration and Hyper-V artifacts
+/App-Isolation.config.json
+*.iso
+*.vhd
+*.vhdx
+*.avhd
+*.avhdx
+*.vmcx
+*.vmrs
+*.vmgs
+/VM/
+/Disks/
+/Checkpoints/
